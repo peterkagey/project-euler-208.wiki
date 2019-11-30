@@ -1,3 +1,4 @@
+Computations based on [Alexey Burdin's solution](https://codegolf.stackexchange.com/a/196425/53884) to my challenge on Code Golf Stack Exchange.
 ### n = 3
 max: 0
 
