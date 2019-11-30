@@ -1,15 +1,12 @@
 Computations based on [Alexey Burdin's solution](https://codegolf.stackexchange.com/a/196425/53884) to my challenge on Code Golf Stack Exchange.
 ### n = 3
-max: 0
-
-zeroes: 1
+Maximum value of 0, with 1 zero.
 ```
 3 | [1,2] | 0
 ```
 
 ### n = 4
-max: 0
-zeroes: 3
+Maximum value of 0, with 3 zeroes.
 ```
 4 | [1,2] | 0
 4 | [1,3] | 0
@@ -17,8 +14,7 @@ zeroes: 3
 ```
 
 ### n = 5
-max: 10
-zeroes: 3
+Maximum value of 10, with 3 zeroes.
 ```
 5 | [1,2] | 0
 5 | [1,3] | 5
@@ -29,8 +25,7 @@ zeroes: 3
 ```
 
 ### n = 6
-max: 6
-zeroes: 6
+Maximum value of 6, with 6 zeroes.
 ```
 6 | [1,2] | 0
 6 | [1,3] | 0
@@ -45,8 +40,7 @@ zeroes: 6
 ```
 
 ### n = 7
-max: 42
-zeroes: 4
+Maximum value of 42, with 4 zeroes.
 ```
 7 | [1,2] | 0
 7 | [1,3] | 7
@@ -66,8 +60,7 @@ zeroes: 4
 ```
 
 ### n = 8
-max: 56
-zeroes: 11
+Maximum value of 56, with 11 zeroes.
 ```
 8 | [1,2] | 0
 8 | [1,3] | 0
@@ -93,8 +86,7 @@ zeroes: 11
 ```
 
 ### n = 9
-max: 63
-zeroes: 10
+Maximum value of 63, with 10 zeroes.
 ```
 9 | [1,2] | 0
 9 | [1,3] | 9
@@ -127,8 +119,7 @@ zeroes: 10
 ```
 
 ### n = 10
-max: 90
-zeroes: 16
+Maximum value of 90, with 16 zeroes.
 ```
 10 | [1,2] | 0
 10 | [1,3] | 0
