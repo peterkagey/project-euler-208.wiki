@@ -1,4 +1,7 @@
 Computations based on [Alexey Burdin's solution](https://codegolf.stackexchange.com/a/196425/53884) to my challenge on Code Golf Stack Exchange.
+
+For example, the entry `7 | [1,6] | 28` means that for a 7-robot (that steps 1/7 of a circle), a (1,6) walk will result in 28 self-intersections.
+
 ### n = 3
 Maximum value of 0, with 1 zero.
 ```
